@@ -1,0 +1,49 @@
+site_name: Ghi chép MariaDB
+site_description: Ghi chép kỹ thuật cá nhân về MariaDB, viết bằng tiếng Việt, mọi ví dụ SQL đều được chạy thử trong CI.
+site_url: https://thanhan92f1.github.io/mariadb-notes-vi/
+repo_url: https://github.com/thanhan92f1/mariadb-notes-vi
+repo_name: thanhan92f1/mariadb-notes-vi
+edit_uri: edit/main/docs/
+copyright: Nội dung CC BY 4.0 · mã MIT · Dự án cá nhân độc lập, không liên kết với MariaDB Foundation hay MariaDB plc.
+
+theme:
+  name: material
+  language: vi
+  features:
+    - navigation.instant
+    - navigation.top
+    - content.code.copy
+    - search.highlight
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Chế độ tối
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Chế độ sáng
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences
+
+nav:
+  - Giới thiệu: index.md
+  - Vận hành:
+      - Kích thước InnoDB buffer pool: bai-viet/innodb-buffer-pool.md
+      - Đọc slow query log: bai-viet/slow-log.md
+      - Connection pooling: bai-viet/connection-pooling.md
+      - Sao lưu và PITR: bai-viet/backup-pitr.md
+      - Nâng cấp 10.11 lên 11.4: bai-viet/nang-cap-10-11-len-11-4.md
+  - Thiết kế và truy vấn:
+      - Index ghép: bai-viet/index-ghep.md
+      - utf8mb4 và collation tiếng Việt: bai-viet/utf8mb4-collation-tieng-viet.md
+      - MariaDB Vector cơ bản: bai-viet/mariadb-vector-co-ban.md
+  - Sao chép và AI:
+      - GTID replication: bai-viet/gtid-replication.md
+      - MCP và agent làm việc với DB an toàn: bai-viet/mcp-agent-an-toan.md
